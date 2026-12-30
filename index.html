@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ganvix Consulting | Cloud, DevOps and AI engineering</title>
+<meta name="description" content="Ganvix Consulting helps businesses untangle, build and run their cloud, DevOps and AI systems.">
+<link rel="canonical" href="https://ganvixconsulting.com/">
+<meta property="og:title" content="Ganvix Consulting">
+<meta property="og:description" content="Cloud, DevOps and AI engineering for growing businesses.">
+<meta property="og:url" content="https://ganvixconsulting.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231D2E8F'/%3E%3Cpath d='M23 11a8 8 0 1 0 1 6h-7' fill='none' stroke='%23FFC93C' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cobalt:#1D2E8F;--ink:#17204F;--mist:#E8ECF7;--sky:#A9BBFF;--yolk:#FFC93C;--white:#fff;--gutter:clamp(1.25rem,5vw,5rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1.125rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--white)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--yolk);outline-offset:4px}
+.light :focus-visible{outline-color:var(--cobalt)}
+.hero{background:var(--cobalt);color:var(--white);overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:.75rem 2rem;justify-content:space-between;align-items:center;padding:1.5rem var(--gutter)}
+.name{font-weight:700;font-size:1.25rem;text-decoration:none}
+.bar nav{display:flex;gap:1.5rem}
+.bar nav a{text-underline-offset:.3em;text-decoration-thickness:1px}
+.pitch{padding:clamp(3rem,8vw,6.5rem) var(--gutter) 1rem}
+h1{font-size:clamp(2.5rem,6.6vw,5.5rem);line-height:1.02;letter-spacing:-.035em;font-weight:700;max-width:15ch;text-wrap:balance}
+.pitch p{max-width:50ch;margin:1.75rem 0 2rem;font-size:1.25rem;color:#DCE3FF}
+.button{display:inline-block;background:var(--yolk);color:var(--ink);font-weight:700;padding:.9rem 1.5rem;text-decoration:none}
+.button:hover{background:var(--white)}
+.lines{display:block;width:100%;height:clamp(140px,24vw,320px)}
+.lines path{fill:none;stroke:var(--sky);stroke-width:3;vector-effect:non-scaling-stroke}
+.lines path.key{stroke:var(--yolk);stroke-width:5}
+section{padding:clamp(4rem,9vw,7.5rem) var(--gutter)}
+h2{font-size:clamp(2rem,4vw,3.25rem);line-height:1.08;letter-spacing:-.025em;max-width:20ch;margin-bottom:clamp(2rem,5vw,4rem);text-wrap:balance}
+h3{font-size:1.5rem;line-height:1.25;letter-spacing:-.01em}
+.service{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:.75rem 3rem;padding:1.75rem 0;border-top:2px solid var(--ink)}
+.service p,.steps p{max-width:58ch}
+.work{background:var(--mist)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2.5rem 3rem;counter-reset:s}
+.steps li{counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-weight:700;font-size:3.5rem;line-height:1;color:var(--cobalt);margin-bottom:1rem}
+.steps p{margin-top:.6rem}
+.contact h2{margin-bottom:1.25rem}
+.contact p{max-width:52ch}
+.mail{display:inline-block;margin-top:2rem;font-weight:700;font-size:clamp(1.2rem,4vw,2.75rem);letter-spacing:-.02em;color:var(--cobalt);text-underline-offset:.18em;text-decoration-thickness:3px;overflow-wrap:anywhere}
+footer{padding:2rem var(--gutter);background:var(--ink);color:var(--white);font-size:1rem}
+@media(max-width:760px){.service,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="bar">
+    <a class="name" href="/">Ganvix Consulting</a>
+    <nav aria-label="Main"><a href="#services">Services</a><a href="#approach">Approach</a><a href="#contact">Contact</a></nav>
+  </div>
+  <div class="pitch">
+    <h1>We untangle the systems your business runs on.</h1>
+    <p>Ganvix Consulting plans, builds and runs cloud, DevOps and AI systems, and leaves your team able to operate them.</p>
+    <a class="button" href="#contact">Talk to us</a>
+  </div>
+  <svg class="lines" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40C180 40 120 270 290 230S330 30 470 90 560 60 720 60H1200"/>
+    <path d="M0 250C160 260 210 20 330 60S400 280 510 200 600 105 740 105H1200"/>
+    <path class="key" d="M0 150C120 60 200 180 250 90S420 170 350 230 200 160 330 130 560 150 760 150H1200"/>
+    <path d="M0 90C140 120 100 210 240 170S400 20 440 160 610 195 740 195H1200"/>
+    <path d="M0 200C190 160 170 40 280 130S370 290 480 250 580 240 720 240H1200"/>
+  </svg>
+</header>
+<main class="light">
+  <section id="services">
+    <h2>What we can take off your plate</h2>
+    <div class="service"><h3>Cloud infrastructure</h3><p>Set up, migrate or tidy AWS and Azure environments, with infrastructure defined in code so changes are reviewed and repeatable.</p></div>
+    <div class="service"><h3>DevOps and delivery</h3><p>Build pipelines, Kubernetes platforms and release processes that let your developers ship without waiting on a specialist.</p></div>
+    <div class="service"><h3>AI and machine learning systems</h3><p>Move AI projects from prototype to production, including retrieval over your own documents, model access, cost control and monitoring.</p></div>
+    <div class="service"><h3>Reliability and monitoring</h3><p>See problems before your customers do, with useful alerts, clear dashboards and a plan for when something breaks.</p></div>
+  </section>
+  <section class="work" id="approach">
+    <h2>How an engagement runs</h2>
+    <ol class="steps">
+      <li><h3>Look</h3><p>We review what you have, what it costs and where it hurts, then write down what we would change first.</p></li>
+      <li><h3>Build</h3><p>We work in small, reviewable steps alongside your team, so you can see progress and change direction.</p></li>
+      <li><h3>Hand over</h3><p>You get the code, the documentation and a walkthrough. Ongoing support is available if you want it.</p></li>
+    </ol>
+  </section>
+  <section class="contact" id="contact">
+    <h2>Tell us what is tangled</h2>
+    <p>Send a few lines about your setup and what you need. We will reply with questions or a suggested first step.</p>
+    <a class="mail" href="mailto:k@ganvixconsulting.com?subject=Project%20enquiry">k@ganvixconsulting.com</a>
+  </section>
+</main>
+<footer>© 2026 Ganvix Consulting</footer>
+</body>
+</html>
